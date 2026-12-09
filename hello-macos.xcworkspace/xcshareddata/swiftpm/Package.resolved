@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/launchdarkly/ios-client-sdk.git",
       "state" : {
-        "revision" : "52636e5b195539a4f072f6b13aff52a00bd6b619",
-        "version" : "11.8.0"
+        "revision" : "8fcb70f3706f83ec93be4aef0c5a44180e905cf6",
+        "version" : "11.8.2"
       }
     },
     {
